@@ -170,6 +170,7 @@ button.mail-card{width:100%;font:inherit;text-align:left;background:transparent;
 .proj:nth-child(2){--c:#FF6B4A;--fg:#15171B;--row:#FFE0D6}
 .proj:nth-child(3){--c:#C6F24E;--fg:#15171B;--row:#EEF8CE}
 .proj:nth-child(4){--c:#8E6BFF;--fg:#fff;--row:#E7DFFF}
+.proj:nth-child(5){--c:#42A5F5;--fg:#15171B;--row:#DCEEFF}
 .proj,.proj:hover{background:var(--row);border-top:0;padding-top:48px;padding-bottom:48px}
 .proj-vis{background:radial-gradient(circle 240px at var(--mx) var(--my),rgba(255,255,255,.3),transparent 70%),var(--c);color:var(--fg)}
 .big-n{-webkit-text-stroke:2px var(--fg)}
@@ -284,7 +285,7 @@ html.has-cursor dialog,html.has-cursor dialog *{cursor:auto!important}html.has-c
 <div class="marquee" aria-hidden="true"><div class="track"><span>Python</span><span>FastAPI</span><span>Node.js</span><span>Express</span><span>Supabase</span><span>PostgreSQL</span><span>TensorFlow</span><span>Machine Learning</span><span>ESP32</span><span>Java</span><span>SQL</span><span>Python</span><span>FastAPI</span><span>Node.js</span><span>Express</span><span>Supabase</span><span>PostgreSQL</span><span>TensorFlow</span><span>Machine Learning</span><span>ESP32</span><span>Java</span><span>SQL</span></div></div>
 
 <section class="work" id="work">
-  <div class="section-head"><h2>Selected work</h2><p>Four projects across backend, civic tech, IoT and research. Select one to open the case study.</p></div>
+  <div class="section-head"><h2>Selected work</h2><p>Five projects across backend, cloud computing, civic tech, IoT and research. Select one to open the case study.</p></div>
   <div id="projects"></div>
 </section>
 
@@ -294,16 +295,18 @@ html.has-cursor dialog,html.has-cursor dialog *{cursor:auto!important}html.has-c
   <div class="proj-filter" id="projFilter"></div>
 </section>
 
+
 <section class="about" id="about">
   <div class="section-head"><h2>About</h2></div>
   <div class="about-body">
-    <p class="big">I'm a full-stack developer and Computer Science student who enjoys turning ideas into working applications.</p>
+    <p class="big">I'm a Computer Science student who enjoys building practical software solutions and turning ideas into working applications.</p>
     <div>
-      <p>My work spans backend development, APIs, databases, and projects that combine software with AI and hardware. I'm especially interested in software development and machine learning. Through internships and hands-on projects, I'm strengthening my engineering fundamentals and learning how reliable applications are designed and built.</p>
-      <p>I value problem-solving, analytical thinking, teamwork, adaptability and continuous learning.</p>
+      <p>My interests lie in backend engineering and full-stack development, where I work with APIs, databases, and application architecture. I've also explored cloud computing, network communication, and intelligent applications through hands-on projects. Through academic projects, personal development, and my Full Stack Developer internship experience at EssProm Academy, I've gained practical exposure to software development and collaborative problem-solving.</p>
+      <p>I value problem-solving, analytical thinking, teamwork, adaptability, and continuous learning. I believe in learning by building, experimenting with new technologies, and continuously improving my approach to engineering challenges.</p>
     </div>
   </div>
 </section>
+
 
 <section class="experience" id="experience">
   <div class="section-head"><h2>Experience &amp; education</h2></div>
@@ -352,7 +355,7 @@ const PROJECTS = [
   short:"Employee module of a multi-user project and task platform.",
   overview:"A project and task platform with Employee and Admin interfaces for assigning tasks, tracking progress and collecting timesheets. I owned the Employee module.",
   problem:"Teams need one place to log daily work, see assigned tasks and submit timesheets without chasing spreadsheets.",
-  role:"Built the Employee module end to end (frontend and backend) as part of a larger team application. I did not build the whole system; the Manager module was shared work.",
+  role:"Developed the Employee module end to end, contributing to both frontend and backend implementation within a collaborative team environment. Worked on employee workflows, REST API integration, database operations, authentication and role-based functionality to deliver a structured and functional project management application.",
   approach:"Express REST APIs on top of a Supabase database. JWT/Supabase authentication middleware (authenticateUser, requirePermission) enforces role-based access, shared with the Manager module.",
   features:["Daily work logging","Centralised task view","Self-service timesheet submission","Role-based access control"],
   learned:"Designing permission checks once and reusing them across modules, and keeping API contracts consistent between frontend and backend.",
@@ -387,7 +390,22 @@ const PROJECTS = [
   features:["Literature review on 6G security and HMIMO","Enabling technologies: metasurfaces, DMAs, RIS, adaptive tuning","MATLAB and CST simulation methodology","HMIMO vs massive MIMO comparison: beamforming accuracy, SNR, interception risk","Practical applications and future-work recommendations"],
   learned:"Reading research papers critically, turning electromagnetic theory into simulation models, and writing up a technical report as a team.",
   tech:["MATLAB","CST Studio Suite","Metasurfaces","6G"], flow:["Literature review","Antenna and channel models","Beamforming simulation","SNR / interception analysis"],
-  status:"Academic simulation study. The report's comparison charts show expected outcomes, and the prototype it describes is a proposed design that was not built.", repo:"", report:"assets/Holographic_MIMO_Security_IDP_Report.pdf", demo:"" }
+  status:"Academic simulation study. The report's comparison charts show expected outcomes, and the prototype it describes is a proposed design that was not built.", repo:"", report:"assets/Holographic_MIMO_Security_IDP_Report.pdf", demo:"" },
+{ id:"aws-network", n:"05", title:"Cloud-Based Network Protocol Implementation and Testing System",
+  cat:"Cloud Computing · Network Programming", year:"2026",
+  short:"A Python-based client-server system implementing TCP and UDP communication, deployed on AWS EC2.",
+  overview:"A cloud-based network communication project that demonstrates TCP and UDP socket programming, client-server communication and file transfer. The application was first tested across two Ubuntu virtual machines and subsequently deployed on an AWS EC2 Ubuntu instance.",
+  problem:"Applications that communicate over networks require reliable data transmission, efficient communication protocols and properly configured server environments. This project explores these concepts through practical implementation and cloud deployment.",
+  role:"Designed and implemented the Python-based client-server application, developed TCP and UDP communication functionality, implemented TCP file transfer, tested communication across separate Ubuntu virtual machines and deployed the server on AWS EC2.",
+  approach:"Implemented socket-based networking in Python using TCP for reliable communication and file transfer, and UDP for connectionless messaging. Tested the system in a VirtualBox environment before deploying the server on an Ubuntu-based AWS EC2 instance for remote communication.",
+  features:["TCP-based client-server communication","UDP-based message communication","TCP file transfer","Testing across two Ubuntu virtual machines","Server deployment on AWS EC2"],
+  learned:"Gained practical experience in socket programming, network protocols, Linux server configuration, cloud deployment and troubleshooting client-server connectivity.",
+  tech:["Python","AWS EC2","Ubuntu","TCP","UDP","Socket Programming","Flask"],
+  flow:["Client Application","TCP / UDP Sockets","EC2 Ubuntu Server","Network Communication"],
+  status:"Successfully deployed and tested on AWS EC2.",
+  repo:"https://github.com/vatsa2005rishika/Cloud-Based-Network-Protocol-System",
+  demo:""
+}
 ];
 const SKILLS = {
  "Languages":["Python","Java","C++","C","SQL","JavaScript"],
@@ -395,13 +413,15 @@ const SKILLS = {
  "Databases":["PostgreSQL","MySQL","MongoDB","Supabase"],
  "Web":["HTML","CSS"],
  "Machine Learning & IoT":["Machine Learning","Neural Networks","TensorFlow","NumPy","Pandas","OpenCV","ESP32"],
+ "Cloud & Networking":["AWS EC2","Linux","TCP/IP","UDP","Socket Programming","Flask"],
  "Tools":["Git","GitHub","Jupyter"]
 };
 const USED_IN = {
  essprom:["Node.js","Express","Supabase","JWT","REST APIs","JavaScript","SQL","Git","HTML","CSS"],
  civic:["FastAPI","Python","PostgreSQL","Supabase","REST APIs","SQL"],
  glove:["ESP32","Python","TensorFlow","NumPy","Pandas","FastAPI","Machine Learning","Neural Networks"],
- mimo:[]
+ mimo:[],
+ "aws-network":["Python","AWS EC2","Linux","TCP/IP","UDP","Socket Programming","Flask","Git","GitHub"]
 };
 
 (() => {
